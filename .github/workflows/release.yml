@@ -84,7 +84,7 @@ jobs:
 
       - uses: dtolnay/rust-toolchain@v1
         with:
-          toolchain: nightly-2026-12-03
+          toolchain: nightly-2026-12-04
 
       - name: check cargo version
         run: cargo --version
